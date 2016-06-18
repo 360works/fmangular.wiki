@@ -1,3 +1,5 @@
+Example url http://192.168.1.71:8080/#/tasks where 192.168.1.71 is the address of the filemaker server.
+The following nginx config files assumes that fmangular has been cloned to /source/fmangular.
 
 	#user  nobody;
 	worker_processes  1;
