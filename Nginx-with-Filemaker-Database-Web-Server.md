@@ -1,3 +1,6 @@
+
+
+
 # Sample nginx configuration file where Nginx is the same machine as the Filemaker Server.
 
 
